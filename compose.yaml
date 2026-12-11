@@ -1,0 +1,23 @@
+name: valenfuentes
+
+services:
+  web:
+    container_name: backend
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./app:/var/www/html
+
+  db:
+    container_name: BBDD
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ValenFuentes
+      MYSQL_USER: ValenFuentes_user
+      MYSQL_PASSWORD: ValenFuentes1234
+      MYSQL_ROOT_PASSWORD: ValenFuentes12341234
+    volumes:
+      - mysql_data:/var/lib/mysql
+volumes:
+  mysql_data:
