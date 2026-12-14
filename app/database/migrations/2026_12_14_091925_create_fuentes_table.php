@@ -21,10 +21,10 @@ return new class extends Migration
             $table->double('geometry_X')->nullable();
             $table->double('geometry_Y')->nullable();
             $table->timestamps();
-            });
-            }
-            
-            /**
+        });
+    }
+
+    /**
      * Reverse the migrations.
      */
     public function down(): void
