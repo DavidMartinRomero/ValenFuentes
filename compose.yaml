@@ -2,7 +2,7 @@ name: valenfuentes
 
 services:
   web:
-    container_name: backend
+    container_name: back_valenfuentes
     build: .
     ports:
       - "127.0.0.1:8080:80"
